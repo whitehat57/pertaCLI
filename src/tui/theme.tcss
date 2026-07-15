@@ -1,0 +1,71 @@
+/* Tema pertaCLI TUI — mobile-first untuk Termux (layar sempit). */
+
+Screen {
+    background: $surface;
+    align: center top;
+}
+
+/* Dashboard: daftar menu vertikal, enak di-tap. */
+#menu-list {
+    width: 100%;
+    height: auto;
+    max-width: 60;
+    margin: 1 1;
+    border: round $primary;
+    padding: 1 1;
+}
+
+#menu-title {
+    text-style: bold;
+    color: $accent;
+    padding: 0 1;
+    margin: 0 0 1 0;
+}
+
+/* Form: kolom tunggal biar muat di layar HP. */
+.form {
+    width: 100%;
+    max-width: 60;
+    height: auto;
+    margin: 1 1;
+    padding: 1 2;
+    border: round $primary;
+}
+
+/* Judul di atas tiap layar fitur. */
+.screen-title {
+    text-style: bold;
+    color: $accent;
+    margin: 0 0 1 0;
+}
+
+/* Sub-judul seksi (mis. "Daftar Backup"). */
+.section-title {
+    text-style: bold;
+    color: $secondary;
+    margin: 1 0 0 0;
+}
+
+/* Semua Label form diberi sedikit ruang di atas. */
+.form Label {
+    margin: 1 0 0 0;
+}
+
+/* Input & tombol memenuhi lebar form. */
+.form Input {
+    width: 100%;
+    margin: 0 0 1 0;
+}
+
+.form Button {
+    width: 100%;
+    margin: 1 0 0 0;
+}
+
+/* Tabel data (stok, riwayat). */
+DataTable {
+    width: 100%;
+    height: auto;
+    max-height: 20;
+    margin: 1 0;
+}

@@ -1,0 +1,7 @@
+# Pertamini CLI
+# Core: no external dependencies — all using Python standard library.
+# sqlite3, pathlib, logging, typing are built-in.
+
+# TUI (opsional — hanya untuk antarmuka Textual `python tui.py`).
+# Termux: pkg install python && pip install textual  (tidak butuh Rust).
+textual>=0.60
